@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sean Leung | Creative Director Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        :root {
+            --apple-bg: #000000;
+            --apple-card: #1c1c1e;
+            --apple-text: #f5f5f7;
+            --apple-gray: #86868b;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--apple-bg);
+            color: var(--apple-text);
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        /* Apple 式毛玻璃導航欄 */
+        .glass-nav {
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: saturate(180%) blur(20px);
+            -webkit-backdrop-filter: saturate(180%) blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        /* 高質感捲動軸 */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #000; }
+        ::-webkit-scrollbar-thumb { background: #333; border-radius: 10px; }
+
+        /* 出場動畫特效 */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* 作品卡片 Hover 效果 */
+        .project-card {
+            background-color: var(--apple-card);
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        @media (min-width: 768px) {
+            .project-card:hover {
+                transform: scale(1.01);
+            }
+        }
+        .project-card img {
+            transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+            filter: brightness(0.85);
+        }
+        .project-card:hover img {
+            transform: scale(1.05);
+            filter: brightness(1.05);
+        }
+
+        /* 標題漸變文字 */
+        .hero-title {
+            background: linear-gradient(180deg, #fff 0%, #86868b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 導航欄 -->
+    <nav class="glass-nav fixed top-0 w-full z-50 py-4 px-6 md:px-12 flex justify-between items-center">
+        <div class="text-xl font-semibold tracking-tight text-white">SEAN LEUNG</div>
+        <div class="hidden md:flex space-x-8 text-sm font-medium">
+            <a href="#projects" class="hover:text-white transition opacity-70 hover:opacity-100">Work</a>
+            <a href="#about" class="hover:text-white transition opacity-70 hover:opacity-100">About</a>
+            <a href="#contact" class="hover:text-white transition opacity-70 hover:opacity-100">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero 標語區塊 (調整了高度比例以縮短與下方項目的距離) -->
+    <header class="h-[70vh] flex flex-col justify-center items-center text-center px-6 pt-20">
+        <h1 class="hero-title text-4xl sm:text-5xl md:text-8xl font-bold tracking-tighter mb-8 reveal leading-[1.1]">
+            Words that Work.<br>Ideas that Move.
+        </h1>
+        <p class="text-base sm:text-lg md:text-2xl font-light text-[#86868b] max-w-2xl reveal delay-100 px-4">
+            A copy-based Creative Director transforming complex strategies into 
+            resonant human stories since 2013.
+        </p>
+    </header>
+
+    <!-- 作品展示牆 (調整 pt-10 與 mb-10 縮減間距) -->
+    <section id="projects" class="pt-10 pb-20 px-6 md:px-12 max-w-[1400px] mx-auto">
+        <div class="mb-10 reveal">
+            <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-white">Selected Works</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+            
+            <!-- Case 01: Samsung Mirror -->
+            <div class="project-card reveal rounded-3xl overflow-hidden group">
+                <div class="aspect-[16/10] overflow-hidden bg-[#111]">
+                    <img src="https://i.imgur.com/1iwUGaS.jpg" alt="Samsung Mirror" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-10">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Samsung · Integrated Campaign</span>
+                        <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">01</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Unfold An Era</h3>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Samsung's largest promotional campaign featuring MIRROR, redefining the brand's presence in the digital age.</p>
+                    <a href="https://drive.google.com/file/d/1wrZrxTB3UuLahXmldTf51NbAp3IeOChL/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                </div>
+            </div>
+
+            <!-- Case 02: Samsung Hins -->
+            <div class="project-card reveal rounded-3xl overflow-hidden group">
+                <div class="aspect-[16/10] overflow-hidden bg-[#111]">
+                    <img src="https://i.imgur.com/BPLQfTQ.jpg" alt="Samsung Hins" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-10">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Samsung · Branded Content</span>
+                        <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">02</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Imaging Reimagined</h3>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Collaborating with Hins Cheung to create a "Mobile Film", showcasing cutting-edge smartphone imaging as a new avenue for communication.</p>
+                    <a href="https://drive.google.com/file/d/1CHRnx4xG5Z7Sx4PxYwTPcjU9JWwtWlXs/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                </div>
+            </div>
+
+            <!-- Case 03: Maxim's Mid-Autumn -->
+            <div class="project-card reveal rounded-3xl overflow-hidden group">
+                <div class="aspect-[16/10] overflow-hidden bg-[#111]">
+                    <img src="https://i.imgur.com/DOc8FB2.jpg" alt="Maxim's Mid-Autumn" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-10">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Maxim's · Brand Film</span>
+                        <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">03</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">The Longing Heart</h3>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">An emotional mini-film portraying a daughter's longing for her father, emphasizing the value of family reunions.</p>
+                    <a href="https://drive.google.com/file/d/1f049ntfiTD1TW44xJoZr5maKTqRSuyli/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                </div>
+            </div>
+
+            <!-- Case 04: Maxim's Japan Animation -->
+            <div class="project-card reveal rounded-3xl overflow-hidden group">
+                <div class="aspect-[16/10] overflow-hidden bg-[#111]">
+                    <img src="https://i.imgur.com/JZvt5z2.jpg" alt="Maxim's LNY" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-10">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Maxim's · Animated Commercial</span>
+                        <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">04</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Festive Spirit Animated</h3>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Collaborated with a Japanese animation studio to create a high-quality CNY ad that uniquely captured the spirit of Hong Kong.</p>
+                    <a href="https://drive.google.com/file/d/1XmiX2qTG5LX1cGZol1JRoAXZcrmkx-1m/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                </div>
+            </div>
+
+            <!-- Case 05: Hang Seng Sandra Ng -->
+            <div class="project-card reveal rounded-3xl overflow-hidden group">
+                <div class="aspect-[16/10] overflow-hidden bg-[#111]">
+                    <img src="https://i.imgur.com/dBcgRPw.jpg" alt="Hang Seng Sandra" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-10">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Hang Seng Bank · Thematic Campaign</span>
+                        <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">05</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Infinite Realization</h3>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Featuring Sandra Ng and her family, effectively promoting Prestige Family+ services to a wider customer base.</p>
+                    <a href="https://drive.google.com/file/d/1igfEBW1BElEz6Eu6XIpsZqBPoZQRZrYf/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                </div>
+            </div>
+
+            <!-- Case 06: HSBC Premier -->
+            <div class="project-card reveal rounded-3xl overflow-hidden group">
+                <div class="aspect-[16/10] overflow-hidden bg-[#111]">
+                    <img src="https://i.imgur.com/GOqjK7R.jpg" alt="HSBC Premier" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-10">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">HSBC · Thematic Campaign</span>
+                        <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">06</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Premier Excellence</h3>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Developing a compelling commercial targeting high-net-worth individuals to meet critical acquisition objectives.</p>
+                    <a href="https://drive.google.com/file/d/1ATPOF6SPxRdBiomDT9j3LhJ5OKL1vuIl/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                </div>
+            </div>
+
+            <!-- Case 07: Prudential Terence Lam -->
+            <div class="project-card reveal rounded-3xl overflow-hidden group">
+                <div class="aspect-[16/10] overflow-hidden bg-[#111]">
+                    <img src="https://i.imgur.com/VO14CvK.jpg" alt="Prudential Terence" class="w-full h-full object-cover">
+                </div>
+                <div class="p-10">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Prudential · Integrated Campaign</span>
+                        <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">07</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">A Human Promise</h3>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Featuring Terence Lam, distilling the brief into a simple, human promise: "Support when you need it most."</p>
+                    <a href="https://drive.google.com/file/d/1Vki7-prFtcPOpWru72hMubrfbI8JR8HZ/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                </div>
+            </div>
+
+            <!-- Case 08: TamJai SamGor Thematic -->
+            <div class="project-card reveal rounded-3xl overflow-hidden group">
+                <div class="aspect-[16/10] overflow-hidden bg-[#111]">
+                    <img src="https://i.imgur.com/gvLFKN8.jpg" alt="TamJai Thematic" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-10">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">TamJai SamGor · Anniversary Campaign</span>
+                        <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">08</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Keep on Spicing Up</h3>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Crafting the thematic tagline "堅持辣着" to celebrate a legacy of perseverance and local flavor.</p>
+                    <a href="https://drive.google.com/file/d/16N7mWfCL_-3SWcNWwowN7L5NsHasgg23/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                </div>
+            </div>
+
+            <!-- Case 09: TamJai SamGor Japan MV -->
+            <div class="project-card reveal rounded-3xl overflow-hidden group">
+                <div class="aspect-[16/10] overflow-hidden bg-[#111]">
+                    <img src="https://i.imgur.com/LP3gGLM.jpg" alt="TamJai Japan MV" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-10">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">TamJai SamGor · Branded Music Video</span>
+                        <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">09</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Never Say Never</h3>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Collaborating with Jeffrey Ngai to shoot a music video in Japan, injecting fresh international appeal into the brand.</p>
+                    <a href="https://drive.google.com/file/d/1Qwk88B7mWfCL_-3SWcNWwowN7L5NsHasgg23/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                </div>
+            </div>
+
+            <!-- Case 10: Ocean Park -->
+            <div class="project-card reveal rounded-3xl overflow-hidden group">
+                <div class="aspect-[16/10] overflow-hidden bg-[#111]">
+                    <img src="https://i.imgur.com/QiTfKcm.jpg" alt="Ocean Park" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-10">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Ocean Park · Campaign Film</span>
+                        <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">10</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Exhilarating Spookiness</h3>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Creating a high-quality promotional video that successfully captured the exhilarating and spooky atmosphere of Halloween.</p>
+                    <a href="https://drive.google.com/file/d/17Ox2akvC1h9QOArMKsZiHtEEeu1WfH-T/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                </div>
+            </div>
+
+            <!-- Case 11: MTR x Yolica -->
+            <div class="project-card reveal rounded-3xl overflow-hidden group">
+                <div class="aspect-[16/10] overflow-hidden bg-[#111]">
+                    <img src="https://i.imgur.com/uhvWN9T.jpg" alt="MTR x Yolica" class="w-full h-full object-cover">
+                </div>
+                <div class="p-6 md:p-10">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">MTR · Anniversary Campaign</span>
+                        <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">11</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Brighter Tomorrow</h3>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Partnering with YOLICA to create a youthful video that refreshed MTR's image for its 45th anniversary.</p>
+                    <a href="https://drive.google.com/file/d/16fc0iNDhanW--aBPbtTBpI0VuRtoYJMb/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                </div>
+            </div>
+
+            <!-- Case 12: InstaMockExam -->
+            <div class="project-card reveal rounded-3xl overflow-hidden group">
+                <div class="aspect-[16/10] overflow-hidden bg-[#111]">
+                    <img src="https://i.imgur.com/Xcriccb.jpg" alt="InstaMockExam" class="w-full h-full object-cover">
+                </div>
+                <div class="p-10">
+                    <div class="flex justify-between items-start mb-4">
+                        <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Hang Seng Bank · Social Activation</span>
+                        <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">12</span>
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">InstaMockExam</h3>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Developing an innovative social media activation that earned my first Kam Fan Gold Award.</p>
+                    <a href="https://drive.google.com/file/d/1-DHVXuTlGvvQz3biohF2MOX0QQkWR_wO/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 經歷介紹區塊 -->
+    <section id="about" class="py-24 px-6 md:px-12 bg-[#0a0a0a]">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-4xl md:text-5xl font-bold mb-12 reveal tracking-tight text-white">The Creative Mind.</h2>
+            <div class="reveal">
+                <p class="text-lg md:text-2xl leading-relaxed text-[#86868b] mb-12 font-light">
+                    I am a copy-based Creative Director dedicated to bridging business logic with human emotion. Since 2013, I've led campaigns for Hong Kong's biggest brands, ensuring every piece of work doesn't just look cool—it performs.
+                </p>
+                <div class="space-y-6">
+                    <!-- Narrow Door -->
+                    <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
+                        <div class="flex flex-col">
+                            <span class="font-medium text-white text-lg">Narrow Door</span>
+                            <span class="text-[10px] text-[#86868b] uppercase tracking-wider">Jan 2026 – Present</span>
+                        </div>
+                        <span class="text-[#86868b] sm:text-right">Creative Director</span>
+                    </div>
+                    <!-- Secret Tour -->
+                    <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
+                        <div class="flex flex-col">
+                            <span class="font-medium text-white text-lg">Secret Tour Hong Kong</span>
+                            <span class="text-[10px] text-[#86868b] uppercase tracking-wider">Aug 2025 – Dec 2025</span>
+                        </div>
+                        <span class="text-[#86868b] sm:text-right">Freelance Writer</span>
+                    </div>
+                    <!-- Publicis -->
+                    <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
+                        <div class="flex flex-col">
+                            <span class="font-medium text-white text-lg">Publicis Groupe</span>
+                            <span class="text-[10px] text-[#86868b] uppercase tracking-wider">Jan 2025 – Aug 2025</span>
+                        </div>
+                        <span class="text-[#86868b] sm:text-right">Freelance Writer</span>
+                    </div>
+                    <!-- Bread Digital -->
+                    <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
+                        <div class="flex flex-col">
+                            <span class="font-medium text-white text-lg">The Bread Digital</span>
+                            <span class="text-[10px] text-[#86868b] uppercase tracking-wider">May 2020 – Dec 2024</span>
+                        </div>
+                        <span class="text-[#86868b] sm:text-right">Associate Creative Director</span>
+                    </div>
+                    <!-- Dentsu McGarryBowen -->
+                    <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
+                        <div class="flex flex-col">
+                            <span class="font-medium text-white text-lg">Dentsu McGarryBowen</span>
+                            <span class="text-[10px] text-[#86868b] uppercase tracking-wider">Sep 2017 – May 2019</span>
+                        </div>
+                        <span class="text-[#86868b] sm:text-right">Senior Copywriter</span>
+                    </div>
+                    <!-- DDB -->
+                    <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
+                        <div class="flex flex-col">
+                            <span class="font-medium text-white text-lg">DDB Hong Kong</span>
+                            <span class="text-[10px] text-[#86868b] uppercase tracking-wider">Feb 2017 – Sep 2017</span>
+                        </div>
+                        <span class="text-[#86868b] sm:text-right">Senior Copywriter</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer id="contact" class="py-32 px-6 text-center">
+        <div class="reveal">
+            <h2 class="text-4xl md:text-7xl font-bold mb-10 tracking-tighter text-white">Let's craft the <br>next story.</h2>
+            <div class="flex flex-col items-center">
+                <a href="https://www.linkedin.com/in/leungsean" target="_blank" class="group flex items-center space-x-2 text-xl md:text-3xl font-light text-white hover:text-[#86868b] transition-all duration-500">
+                    <span>Connect on LinkedIn</span>
+                    <span class="transform group-hover:translate-x-2 transition-transform duration-300">→</span>
+                </a>
+            </div>
+            
+            <p class="mt-20 text-[10px] uppercase tracking-[0.4em] opacity-30">© 2025 Sean Leung. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Apple 風格的滾動出場監聽器
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
