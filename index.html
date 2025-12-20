@@ -24,7 +24,7 @@
             overflow-x: hidden;
         }
 
-        /* Apple 式毛玻璃導航欄 */
+        /* Apple Glassmorphism Nav */
         .glass-nav {
             background: rgba(0, 0, 0, 0.8);
             backdrop-filter: saturate(180%) blur(20px);
@@ -32,23 +32,23 @@
             border-bottom: 1px solid rgba(255, 255, 255, 0.1);
         }
 
-        /* 高質感捲動軸 */
+        /* Sophisticated Scrollbar */
         ::-webkit-scrollbar { width: 6px; }
         ::-webkit-scrollbar-track { background: #000; }
         ::-webkit-scrollbar-thumb { background: #333; border-radius: 10px; }
 
-        /* 出場動畫特效 */
+        /* Animation Keyframes */
         .reveal {
             opacity: 0;
             transform: translateY(30px);
-            transition: all 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
         }
         .reveal.active {
             opacity: 1;
             transform: translateY(0);
         }
 
-        /* 作品卡片 Hover 效果 */
+        /* Project Card Hover */
         .project-card {
             background-color: var(--apple-card);
             transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
@@ -67,7 +67,7 @@
             filter: brightness(1.05);
         }
 
-        /* 標題漸變文字 */
+        /* Typography */
         .hero-title {
             background: linear-gradient(180deg, #fff 0%, #86868b 100%);
             -webkit-background-clip: text;
@@ -77,7 +77,7 @@
 </head>
 <body>
 
-    <!-- 導航欄 -->
+    <!-- Navigation -->
     <nav class="glass-nav fixed top-0 w-full z-50 py-4 px-6 md:px-12 flex justify-between items-center">
         <div class="text-xl font-semibold tracking-tight text-white">SEAN LEUNG</div>
         <div class="hidden md:flex space-x-8 text-sm font-medium">
@@ -87,19 +87,19 @@
         </div>
     </nav>
 
-    <!-- Hero 標語區塊 (調整了高度比例以縮短與下方項目的距離) -->
-    <header class="h-[70vh] flex flex-col justify-center items-center text-center px-6 pt-20">
+    <!-- Hero Section -->
+    <header class="h-[80vh] flex flex-col justify-center items-center text-center px-6">
         <h1 class="hero-title text-4xl sm:text-5xl md:text-8xl font-bold tracking-tighter mb-8 reveal leading-[1.1]">
             Words that Work.<br>Ideas that Move.
         </h1>
-        <p class="text-base sm:text-lg md:text-2xl font-light text-[#86868b] max-w-2xl reveal delay-100 px-4">
+        <p class="text-base sm:text-lg md:text-2xl font-light text-[#86868b] max-w-2xl reveal delay-100 px-4 text-center">
             A copy-based Creative Director transforming complex strategies into 
             resonant human stories since 2013.
         </p>
     </header>
 
-    <!-- 作品展示牆 (調整 pt-10 與 mb-10 縮減間距) -->
-    <section id="projects" class="pt-10 pb-20 px-6 md:px-12 max-w-[1400px] mx-auto">
+    <!-- Project Gallery -->
+    <section id="projects" class="py-20 px-6 md:px-12 max-w-[1400px] mx-auto">
         <div class="mb-10 reveal">
             <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-white">Selected Works</h2>
         </div>
@@ -133,7 +133,7 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">02</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Imaging Reimagined</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Collaborating with Hins Cheung to create a "Mobile Film", showcasing cutting-edge smartphone imaging as a new avenue for communication.</p>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Collaborating with Hins Cheung to create a "Mobile Film", showcasing cutting-edge smartphone imaging as a new medium.</p>
                     <a href="https://drive.google.com/file/d/1CHRnx4xG5Z7Sx4PxYwTPcjU9JWwtWlXs/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
                 </div>
             </div>
@@ -157,7 +157,7 @@
             <!-- Case 04: Maxim's Japan Animation -->
             <div class="project-card reveal rounded-3xl overflow-hidden group">
                 <div class="aspect-[16/10] overflow-hidden bg-[#111]">
-                    <img src="https://i.imgur.com/JZvt5z2.jpg" alt="Maxim's LNY" class="w-full h-full object-cover">
+                    <img src="https://i.imgur.com/JZvt5z2.jpg" alt="Maxim's CNY" class="w-full h-full object-cover">
                 </div>
                 <div class="p-6 md:p-10">
                     <div class="flex justify-between items-start mb-4">
@@ -165,7 +165,7 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">04</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Festive Spirit Animated</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Collaborated with a Japanese animation studio to create a high-quality CNY ad that uniquely captured the spirit of Hong Kong.</p>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Collaborated with a Japanese animation studio to create a high-quality CNY ad for Hong Kong.</p>
                     <a href="https://drive.google.com/file/d/1XmiX2qTG5LX1cGZol1JRoAXZcrmkx-1m/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
                 </div>
             </div>
@@ -181,7 +181,7 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">05</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Infinite Realization</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Featuring Sandra Ng and her family, effectively promoting Prestige Family+ services to a wider customer base.</p>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Featuring Sandra Ng and her family, promoting Prestige Family+ services to a wider audience base.</p>
                     <a href="https://drive.google.com/file/d/1igfEBW1BElEz6Eu6XIpsZqBPoZQRZrYf/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
                 </div>
             </div>
@@ -197,7 +197,7 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">06</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Premier Excellence</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Developing a compelling commercial targeting high-net-worth individuals to meet critical acquisition objectives.</p>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Developing a compelling commercial targeting high-net-worth individuals to meet critical objectives.</p>
                     <a href="https://drive.google.com/file/d/1ATPOF6SPxRdBiomDT9j3LhJ5OKL1vuIl/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
                 </div>
             </div>
@@ -213,7 +213,7 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">07</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">A Human Promise</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Featuring Terence Lam, distilling the brief into a simple, human promise: "Support when you need it most."</p>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Featuring Terence Lam, distilling the brief into a human promise: "Support when you need it most."</p>
                     <a href="https://drive.google.com/file/d/1Vki7-prFtcPOpWru72hMubrfbI8JR8HZ/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
                 </div>
             </div>
@@ -229,7 +229,7 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">08</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Keep on Spicing Up</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Crafting the thematic tagline "堅持辣着" to celebrate a legacy of perseverance and local flavor.</p>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Celebrating a legacy of local flavor and perseverance through a powerful thematic execution.</p>
                     <a href="https://drive.google.com/file/d/16N7mWfCL_-3SWcNWwowN7L5NsHasgg23/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
                 </div>
             </div>
@@ -245,8 +245,8 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">09</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Never Say Never</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Collaborating with Jeffrey Ngai to shoot a music video in Japan, injecting fresh international appeal into the brand.</p>
-                    <a href="https://drive.google.com/file/d/1Qwk88B7mWfCL_-3SWcNWwowN7L5NsHasgg23/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Collaborating with Jeffrey Ngai to shoot a music video in Japan, injecting fresh international appeal.</p>
+                    <a href="https://drive.google.com/file/d/1Qwk88B7mV4eJmeQI3UmLj0nftvFEk7fT/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
                 </div>
             </div>
 
@@ -261,7 +261,7 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">10</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Exhilarating Spookiness</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Creating a high-quality promotional video that successfully captured the exhilarating and spooky atmosphere of Halloween.</p>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Creating a high-quality video that successfully captured the exhilarating atmosphere of Halloween.</p>
                     <a href="https://drive.google.com/file/d/17Ox2akvC1h9QOArMKsZiHtEEeu1WfH-T/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
                 </div>
             </div>
@@ -277,7 +277,7 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">11</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Brighter Tomorrow</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Partnering with YOLICA to create a youthful video that refreshed MTR's image for its 45th anniversary.</p>
+                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Partnering with YOLICA to refresh MTR's image for its 45th anniversary.</p>
                     <a href="https://drive.google.com/file/d/16fc0iNDhanW--aBPbtTBpI0VuRtoYJMb/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
                 </div>
             </div>
@@ -301,7 +301,7 @@
         </div>
     </section>
 
-    <!-- 經歷介紹區塊 -->
+    <!-- About / Experience Section -->
     <section id="about" class="py-24 px-6 md:px-12 bg-[#0a0a0a]">
         <div class="max-w-4xl mx-auto">
             <h2 class="text-4xl md:text-5xl font-bold mb-12 reveal tracking-tight text-white">The Creative Mind.</h2>
@@ -316,7 +316,7 @@
                             <span class="font-medium text-white text-lg">Narrow Door</span>
                             <span class="text-[10px] text-[#86868b] uppercase tracking-wider">Jan 2026 – Present</span>
                         </div>
-                        <span class="text-[#86868b] sm:text-right">Creative Director</span>
+                        <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2">Creative Director</span>
                     </div>
                     <!-- Secret Tour -->
                     <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
@@ -324,7 +324,7 @@
                             <span class="font-medium text-white text-lg">Secret Tour Hong Kong</span>
                             <span class="text-[10px] text-[#86868b] uppercase tracking-wider">Aug 2025 – Dec 2025</span>
                         </div>
-                        <span class="text-[#86868b] sm:text-right">Freelance Writer</span>
+                        <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2">Freelance Writer</span>
                     </div>
                     <!-- Publicis -->
                     <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
@@ -332,7 +332,7 @@
                             <span class="font-medium text-white text-lg">Publicis Groupe</span>
                             <span class="text-[10px] text-[#86868b] uppercase tracking-wider">Jan 2025 – Aug 2025</span>
                         </div>
-                        <span class="text-[#86868b] sm:text-right">Freelance Writer</span>
+                        <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2">Freelance Writer</span>
                     </div>
                     <!-- Bread Digital -->
                     <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
@@ -340,15 +340,15 @@
                             <span class="font-medium text-white text-lg">The Bread Digital</span>
                             <span class="text-[10px] text-[#86868b] uppercase tracking-wider">May 2020 – Dec 2024</span>
                         </div>
-                        <span class="text-[#86868b] sm:text-right">Associate Creative Director</span>
+                        <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2">Associate CD</span>
                     </div>
-                    <!-- Dentsu McGarryBowen -->
+                    <!-- Dentsu -->
                     <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
                         <div class="flex flex-col">
                             <span class="font-medium text-white text-lg">Dentsu McGarryBowen</span>
                             <span class="text-[10px] text-[#86868b] uppercase tracking-wider">Sep 2017 – May 2019</span>
                         </div>
-                        <span class="text-[#86868b] sm:text-right">Senior Copywriter</span>
+                        <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2">Senior Copywriter</span>
                     </div>
                     <!-- DDB -->
                     <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
@@ -356,20 +356,20 @@
                             <span class="font-medium text-white text-lg">DDB Hong Kong</span>
                             <span class="text-[10px] text-[#86868b] uppercase tracking-wider">Feb 2017 – Sep 2017</span>
                         </div>
-                        <span class="text-[#86868b] sm:text-right">Senior Copywriter</span>
+                        <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2">Senior Copywriter</span>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 頁尾 -->
-    <footer id="contact" class="py-32 px-6 text-center">
+    <!-- Footer -->
+    <footer id="contact" class="py-40 px-6 text-center">
         <div class="reveal">
             <h2 class="text-4xl md:text-7xl font-bold mb-10 tracking-tighter text-white">Let's craft the <br>next story.</h2>
             <div class="flex flex-col items-center">
                 <a href="https://www.linkedin.com/in/leungsean" target="_blank" class="group flex items-center space-x-2 text-xl md:text-3xl font-light text-white hover:text-[#86868b] transition-all duration-500">
-                    <span>Connect on LinkedIn</span>
+                    <span class="underline underline-offset-8 decoration-1">Connect on LinkedIn</span>
                     <span class="transform group-hover:translate-x-2 transition-transform duration-300">→</span>
                 </a>
             </div>
@@ -379,7 +379,7 @@
     </footer>
 
     <script>
-        // Apple 風格的滾動出場監聽器
+        // Apple-style Intersection Observer
         const observerOptions = {
             threshold: 0.1,
             rootMargin: "0px 0px -50px 0px"
