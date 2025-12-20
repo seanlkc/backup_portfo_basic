@@ -398,11 +398,15 @@
                 </a>
             </div>
             
-            <p class="mt-20 text-[10px] uppercase tracking-[0.4em] opacity-30">© 2025 Sean Leung. All Rights Reserved.</p>
+            <!-- 自動更新年份的版權聲明 -->
+            <p class="mt-20 text-[10px] uppercase tracking-[0.4em] opacity-30">© <span id="copyright-year">2025</span> Sean Leung. All Rights Reserved.</p>
         </div>
     </footer>
 
     <script>
+        // 自動更新當前年份
+        document.getElementById('copyright-year').textContent = new Date().getFullYear();
+
         // Apple 風格的滾動出場監聽器
         const observerOptions = {
             threshold: 0.1,
