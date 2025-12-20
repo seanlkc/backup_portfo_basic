@@ -78,33 +78,34 @@
 <body>
 
     <!-- Navigation -->
-    <nav class="glass-nav fixed top-0 w-full z-50 py-4 px-6 md:px-12 flex justify-between items-center">
-        <div class="text-xl font-semibold tracking-tight text-white">SEAN LEUNG</div>
-        <div class="hidden md:flex space-x-8 text-sm font-medium">
+    <nav class="glass-nav fixed top-0 w-full z-50 py-4 px-4 md:px-12 flex justify-between items-center">
+        <div class="text-lg md:text-xl font-semibold tracking-tight text-white">SEAN LEUNG</div>
+        <!-- 修正：移除了 hidden md:flex，確保在手機版也能看見 -->
+        <div class="flex space-x-4 md:space-x-8 text-[11px] md:text-sm font-medium">
             <a href="#projects" class="hover:text-white transition opacity-70 hover:opacity-100">Work</a>
             <a href="#about" class="hover:text-white transition opacity-70 hover:opacity-100">About</a>
-            <a href="#contact" class="hover:text-white transition opacity-70 hover:opacity-100">Contact</a>
+            <a href="#contact" class="hover:text-white transition opacity-70 hover:opacity-100">Connect</a>
         </div>
     </nav>
 
-    <!-- Hero Section (高度恢復為 80vh) -->
-    <header class="h-[80vh] flex flex-col justify-center items-center text-center px-6">
+    <!-- Hero Section -->
+    <header class="h-[70vh] flex flex-col justify-center items-center text-center px-6">
         <h1 class="hero-title text-4xl sm:text-5xl md:text-8xl font-bold tracking-tighter mb-8 reveal leading-[1.1]">
             Words that Work.<br>Ideas that Move.
         </h1>
-        <p class="text-base sm:text-lg md:text-2xl font-light text-[#86868b] max-w-2xl reveal delay-100 px-4 text-center">
+        <p class="text-base sm:text-lg md:text-2xl font-light text-[#86868b] max-w-2xl reveal delay-100 px-4 text-center text-pretty">
             A copy-based Creative Director transforming complex strategies into 
             resonant human stories since 2013.
         </p>
     </header>
 
-    <!-- Project Gallery (緊湊間距 pt-4) -->
-    <section id="projects" class="pt-4 pb-20 px-6 md:px-12 max-w-[1400px] mx-auto">
+    <!-- Project Gallery -->
+    <section id="projects" class="pt-0 pb-20 px-6 md:px-12 max-w-[1400px] mx-auto">
         <div class="mb-10 reveal">
-            <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-white">Selected Works</h2>
+            <h2 class="text-3xl md:text-4xl font-semibold tracking-tight text-white text-left">Selected Works</h2>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 text-left">
             
             <!-- Case 01: Samsung Mirror -->
             <div class="project-card reveal rounded-3xl overflow-hidden group">
@@ -116,9 +117,9 @@
                         <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Samsung · Integrated Campaign</span>
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">01</span>
                     </div>
-                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Unfold An Era</h3>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">Unfold An Era</h3>
                     <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Samsung's largest promotional campaign featuring MIRROR, redefining the brand's presence in the digital age.</p>
-                    <a href="https://drive.google.com/file/d/1wrZrxTB3UuLahXmldTf51NbAp3IeOChL/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                    <a href="https://drive.google.com/file/d/1wrZrxTB3UuLahXmldTf51NbAp3IeOChL/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white underline underline-offset-4 decoration-1 hover:opacity-70 transition-opacity">Watch →</a>
                 </div>
             </div>
 
@@ -132,9 +133,9 @@
                         <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Samsung · Branded Content</span>
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">02</span>
                     </div>
-                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Imaging Reimagined</h3>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">Imaging Reimagined</h3>
                     <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Collaborating with Hins Cheung to create a "Mobile Film", showcasing cutting-edge smartphone imaging as a new medium.</p>
-                    <a href="https://drive.google.com/file/d/1CHRnx4xG5Z7Sx4PxYwTPcjU9JWwtWlXs/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                    <a href="https://drive.google.com/file/d/1CHRnx4xG5Z7Sx4PxYwTPcjU9JWwtWlXs/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white underline underline-offset-4 decoration-1 hover:opacity-70 transition-opacity">Watch →</a>
                 </div>
             </div>
 
@@ -148,9 +149,9 @@
                         <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Maxim's · Brand Film</span>
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">03</span>
                     </div>
-                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">The Longing Heart</h3>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">The Longing Heart</h3>
                     <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">An emotional mini-film portraying a daughter's longing for her father, emphasizing the value of family reunions.</p>
-                    <a href="https://drive.google.com/file/d/1f049ntfiTD1TW44xJoZr5maKTqRSuyli/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                    <a href="https://drive.google.com/file/d/1f049ntfiTD1TW44xJoZr5maKTqRSuyli/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white underline underline-offset-4 decoration-1 hover:opacity-70 transition-opacity">Watch →</a>
                 </div>
             </div>
 
@@ -164,9 +165,9 @@
                         <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Maxim's · Animated Commercial</span>
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">04</span>
                     </div>
-                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Festive Spirit Animated</h3>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">Festive Spirit Animated</h3>
                     <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Collaborated with a Japanese animation studio to create a high-quality CNY ad for Hong Kong.</p>
-                    <a href="https://drive.google.com/file/d/1XmiX2qTG5LX1cGZol1JRoAXZcrmkx-1m/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                    <a href="https://drive.google.com/file/d/1XmiX2qTG5LX1cGZol1JRoAXZcrmkx-1m/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white underline underline-offset-4 decoration-1 hover:opacity-70 transition-opacity">Watch →</a>
                 </div>
             </div>
 
@@ -180,9 +181,9 @@
                         <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Hang Seng Bank · Thematic Campaign</span>
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">05</span>
                     </div>
-                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Infinite Realization</h3>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">Infinite Realization</h3>
                     <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Featuring Sandra Ng and her family, promoting Prestige Family+ services to a wider audience base.</p>
-                    <a href="https://drive.google.com/file/d/1igfEBW1BElEz6Eu6XIpsZqBPoZQRZrYf/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                    <a href="https://drive.google.com/file/d/1igfEBW1BElEz6Eu6XIpsZqBPoZQRZrYf/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white underline underline-offset-4 decoration-1 hover:opacity-70 transition-opacity">Watch →</a>
                 </div>
             </div>
 
@@ -196,9 +197,9 @@
                         <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">HSBC · Thematic Campaign</span>
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">06</span>
                     </div>
-                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Premier Excellence</h3>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">Premier Excellence</h3>
                     <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Developing a compelling commercial targeting high-net-worth individuals to meet critical objectives.</p>
-                    <a href="https://drive.google.com/file/d/1ATPOF6SPxRdBiomDT9j3LhJ5OKL1vuIl/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                    <a href="https://drive.google.com/file/d/1ATPOF6SPxRdBiomDT9j3LhJ5OKL1vuIl/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white underline underline-offset-4 decoration-1 hover:opacity-70 transition-opacity">Watch →</a>
                 </div>
             </div>
 
@@ -212,9 +213,9 @@
                         <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Prudential · Integrated Campaign</span>
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">07</span>
                     </div>
-                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">A Human Promise</h3>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">A Human Promise</h3>
                     <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Featuring Terence Lam, distilling the brief into a human promise: "Support when you need it most."</p>
-                    <a href="https://drive.google.com/file/d/1Vki7-prFtcPOpWru72hMubrfbI8JR8HZ/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                    <a href="https://drive.google.com/file/d/1Vki7-prFtcPOpWru72hMubrfbI8JR8HZ/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white underline underline-offset-4 decoration-1 hover:opacity-70 transition-opacity">Watch →</a>
                 </div>
             </div>
 
@@ -228,9 +229,9 @@
                         <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">TamJai SamGor · Anniversary Campaign</span>
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">08</span>
                     </div>
-                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Keep on Spicing Up</h3>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">Keep on Spicing Up</h3>
                     <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Celebrating a legacy of local flavor and perseverance through a powerful thematic execution.</p>
-                    <a href="https://drive.google.com/file/d/16N7mWfCL_-3SWcNWwowN7L5NsHasgg23/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                    <a href="https://drive.google.com/file/d/16N7mWfCL_-3SWcNWwowN7L5NsHasgg23/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white underline underline-offset-4 decoration-1 hover:opacity-70 transition-opacity">Watch →</a>
                 </div>
             </div>
 
@@ -244,9 +245,9 @@
                         <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">TamJai SamGor · Branded Music Video</span>
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">09</span>
                     </div>
-                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Never Say Never</h3>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">Never Say Never</h3>
                     <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Collaborating with Jeffrey Ngai to shoot a music video in Japan, injecting fresh international appeal.</p>
-                    <a href="https://drive.google.com/file/d/1Qwk88B7mV4eJmeQI3UmLj0nftvFEk7fT/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                    <a href="https://drive.google.com/file/d/1Qwk88B7mV4eJmeQI3UmLj0nftvFEk7fT/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white underline underline-offset-4 decoration-1 hover:opacity-70 transition-opacity">Watch →</a>
                 </div>
             </div>
 
@@ -260,9 +261,9 @@
                         <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Ocean Park · Campaign Film</span>
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">10</span>
                     </div>
-                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Exhilarating Spookiness</h3>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">Exhilarating Spookiness</h3>
                     <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Creating a high-quality video that successfully captured the exhilarating atmosphere of Halloween.</p>
-                    <a href="https://drive.google.com/file/d/17Ox2akvC1h9QOArMKsZiHtEEeu1WfH-T/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                    <a href="https://drive.google.com/file/d/17Ox2akvC1h9QOArMKsZiHtEEeu1WfH-T/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white underline underline-offset-4 decoration-1 hover:opacity-70 transition-opacity">Watch →</a>
                 </div>
             </div>
 
@@ -276,9 +277,9 @@
                         <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">MTR · Anniversary Campaign</span>
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">11</span>
                     </div>
-                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">Brighter Tomorrow</h3>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">Brighter Tomorrow</h3>
                     <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Partnering with YOLICA to refresh MTR's image for its 45th anniversary.</p>
-                    <a href="https://drive.google.com/file/d/16fc0iNDhanW--aBPbtTBpI0VuRtoYJMb/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                    <a href="https://drive.google.com/file/d/16fc0iNDhanW--aBPbtTBpI0VuRtoYJMb/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white underline underline-offset-4 decoration-1 hover:opacity-70 transition-opacity">Watch →</a>
                 </div>
             </div>
 
@@ -292,9 +293,9 @@
                         <span class="text-[10px] md:text-xs font-medium uppercase tracking-widest text-[#86868b]">Hang Seng Bank · Social Activation</span>
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">12</span>
                     </div>
-                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white">InstaMockExam</h3>
+                    <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">InstaMockExam</h3>
                     <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Developing an innovative social media activation that earned my first Kam Fan Gold Award.</p>
-                    <a href="https://drive.google.com/file/d/1-DHVXuTlGvvQz3biohF2MOX0QQkWR_wO/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white hover:underline underline-offset-4">Watch →</a>
+                    <a href="https://drive.google.com/file/d/1-DHVXuTlGvvQz3biohF2MOX0QQkWR_wO/view?usp=drive_link" target="_blank" class="text-xs md:text-sm font-medium text-white underline underline-offset-4 decoration-1 hover:opacity-70 transition-opacity">Watch →</a>
                 </div>
             </div>
 
@@ -302,9 +303,9 @@
     </section>
 
     <!-- About / Experience Section -->
-    <section id="about" class="py-24 px-6 md:px-12 bg-[#0a0a0a]">
+    <section id="about" class="py-24 px-6 md:px-12 bg-[#0a0a0a] text-left">
         <div class="max-w-4xl mx-auto">
-            <h2 class="text-4xl md:text-5xl font-bold mb-12 reveal tracking-tight text-white">The Creative Mind.</h2>
+            <h2 class="text-4xl md:text-5xl font-bold mb-12 reveal tracking-tight text-white leading-tight">The Creative Mind.</h2>
             <div class="reveal">
                 <p class="text-lg md:text-2xl leading-relaxed text-[#86868b] mb-12 font-light">
                     I am a copy-based Creative Director dedicated to bridging business logic with human emotion. Since 2013, I've led campaigns for Hong Kong's biggest brands, ensuring every piece of work doesn't just look cool—it performs.
@@ -324,7 +325,7 @@
                             <span class="font-medium text-white text-lg">Secret Tour Hong Kong</span>
                             <span class="text-[10px] text-[#86868b] uppercase tracking-wider">Aug 2025 – Dec 2025</span>
                         </div>
-                        <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2">Freelance Writer</span>
+                        <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2 text-pretty">Freelance Writer</span>
                     </div>
                     <!-- Publicis -->
                     <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
@@ -332,7 +333,7 @@
                             <span class="font-medium text-white text-lg">Publicis Groupe</span>
                             <span class="text-[10px] text-[#86868b] uppercase tracking-wider">Jan 2025 – Aug 2025</span>
                         </div>
-                        <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2">Freelance Writer</span>
+                        <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2 text-pretty">Freelance Writer</span>
                     </div>
                     <!-- Bread Digital -->
                     <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
@@ -366,7 +367,7 @@
     <!-- Footer -->
     <footer id="contact" class="py-40 px-6 text-center">
         <div class="reveal">
-            <h2 class="text-4xl md:text-7xl font-bold mb-10 tracking-tighter text-white">Let's craft the <br>next story.</h2>
+            <h2 class="text-4xl md:text-7xl font-bold mb-10 tracking-tighter text-white leading-tight">Let's craft the <br>next story.</h2>
             <div class="flex flex-col items-center">
                 <a href="https://www.linkedin.com/in/leungsean" target="_blank" class="group flex items-center space-x-2 text-xl md:text-3xl font-light text-white hover:text-[#86868b] transition-all duration-500">
                     <span class="underline underline-offset-8 decoration-1">Connect on LinkedIn</span>
