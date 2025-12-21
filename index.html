@@ -9,8 +9,8 @@
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
 
         :root {
-            --apple-bg: #000000;
-            --apple-card: #1c1c1e;
+            --apple-bg: #0A0A0A; 
+            --apple-card: rgba(28, 28, 30, 0.7);
             --apple-text: #f5f5f7;
             --apple-gray: #86868b;
         }
@@ -18,23 +18,41 @@
         body {
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
             background-color: var(--apple-bg);
+            /* 環境光感 Ambient Lighting */
+            background-image: 
+                radial-gradient(circle at 0% 0%, rgba(255, 255, 255, 0.04) 0%, transparent 70%),
+                radial-gradient(circle at 100% 100%, rgba(255, 255, 255, 0.03) 0%, transparent 70%);
+            background-attachment: fixed;
+            background-repeat: no-repeat;
             color: var(--apple-text);
             scroll-behavior: smooth;
             -webkit-font-smoothing: antialiased;
             overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        /* 防止色階斷層的微噪點層 */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 9999;
+            opacity: 0.015;
+            pointer-events: none;
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3BaseFilter id='filter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/baseFilter%3E%3Crect width='100%25' height='100%25' filter='url(%23filter)'/%3E%3C/svg%3E");
         }
 
         /* Apple 式毛玻璃導航欄 */
         .glass-nav {
-            background: rgba(0, 0, 0, 0.8);
+            background: rgba(10, 10, 10, 0.8);
             backdrop-filter: saturate(180%) blur(20px);
             -webkit-backdrop-filter: saturate(180%) blur(20px);
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
         }
 
         /* 高質感捲動軸 */
         ::-webkit-scrollbar { width: 6px; }
-        ::-webkit-scrollbar-track { background: #000; }
+        ::-webkit-scrollbar-track { background: transparent; }
         ::-webkit-scrollbar-thumb { background: #333; border-radius: 10px; }
 
         /* 出場動畫特效 */
@@ -48,10 +66,13 @@
             transform: translateY(0);
         }
 
-        /* 作品卡片 Hover 效果 */
+        /* 作品卡片樣式與按鈕對齊優化 */
         .project-card {
             background-color: var(--apple-card);
-            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), border 0.6s ease;
             display: flex;
             flex-direction: column;
             height: 100%;
@@ -59,6 +80,7 @@
         @media (min-width: 768px) {
             .project-card:hover {
                 transform: scale(1.01);
+                border-color: rgba(255, 255, 255, 0.1);
             }
         }
         .project-card img {
@@ -174,7 +196,7 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">04</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">Festive Spirit Animated</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Collaborated with a Japanese animation studio to create a high-quality CNY ad for Hong Kong.</p>
+                    <p class="text-sm md:text-base text-[#86868b] font-light leading-relaxed mb-6">Collaborated with a Japanese animation studio to create a high-quality CNY ad for Hong Kong.</p>
                     <a href="https://drive.google.com/file/d/1XmiX2qTG5LX1cGZol1JRoAXZcrmkx-1m/view?usp=drive_link" target="_blank" class="mt-auto text-xs md:text-sm font-medium text-white hover:opacity-70 transition-opacity">
                         <span class="underline underline-offset-4 decoration-1">Watch</span> →
                     </a>
@@ -228,17 +250,17 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">07</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">A Human Promise</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Featuring Terence Lam, distilling the brief into a human promise: "Support when you need it most."</p>
+                    <p class="text-sm md:text-base text-[#86868b] font-light leading-relaxed mb-6">Featuring Terence Lam, distilling the brief into a human promise: "Support when you need it most."</p>
                     <a href="https://drive.google.com/file/d/1Vki7-prFtcPOpWru72hMubrfbI8JR8HZ/view?usp=drive_link" target="_blank" class="mt-auto text-xs md:text-sm font-medium text-white hover:opacity-70 transition-opacity">
                         <span class="underline underline-offset-4 decoration-1">Watch</span> →
                     </a>
                 </div>
             </div>
 
-            <!-- Case 08: TamJai SamGor Thematic -->
+            <!-- Case 08: TamJai SamGor -->
             <div class="project-card reveal rounded-3xl overflow-hidden group">
                 <div class="aspect-[16/9] overflow-hidden bg-[#111]">
-                    <img src="https://i.imgur.com/gvLFKN8.jpg" alt="TamJai Thematic" class="w-full h-full object-cover">
+                    <img src="https://i.imgur.com/gvLFKN8.jpg" alt="TamJai SamGor" class="w-full h-full object-cover">
                 </div>
                 <div class="p-6 md:p-10 flex flex-col flex-1 text-left">
                     <div class="flex justify-between items-start mb-4">
@@ -246,17 +268,17 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">08</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">Keep on Spicing Up</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Celebrating a legacy of local flavor and perseverance through a powerful thematic execution.</p>
+                    <p class="text-sm md:text-base text-[#86868b] font-light leading-relaxed mb-6">Celebrating a legacy of local flavor and perseverance through a powerful thematic execution.</p>
                     <a href="https://drive.google.com/file/d/16N7mWfCL_-3SWcNWwowN7L5NsHasgg23/view?usp=drive_link" target="_blank" class="mt-auto text-xs md:text-sm font-medium text-white hover:opacity-70 transition-opacity">
                         <span class="underline underline-offset-4 decoration-1">Watch</span> →
                     </a>
                 </div>
             </div>
 
-            <!-- Case 09: TamJai SamGor Japan MV -->
+            <!-- Case 09: TamJai SamGor Jeffrey MV -->
             <div class="project-card reveal rounded-3xl overflow-hidden group">
                 <div class="aspect-[16/9] overflow-hidden bg-[#111]">
-                    <img src="https://i.imgur.com/LP3gGLM.jpg" alt="TamJai Japan MV" class="w-full h-full object-cover">
+                    <img src="https://i.imgur.com/LP3gGLM.jpg" alt="Never Say Never MV" class="w-full h-full object-cover">
                 </div>
                 <div class="p-6 md:p-10 flex flex-col flex-1 text-left">
                     <div class="flex justify-between items-start mb-4">
@@ -264,17 +286,17 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">09</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">Never Say Never</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Collaborating with Jeffrey Ngai to shoot a music video in Japan, injecting fresh international appeal.</p>
+                    <p class="text-sm md:text-base text-[#86868b] font-light leading-relaxed mb-6">Collaborating with Jeffrey Ngai to shoot a music video in Japan, injecting fresh international appeal.</p>
                     <a href="https://drive.google.com/file/d/1Qwk88B7mV4eJmeQI3UmLj0nftvFEk7fT/view?usp=drive_link" target="_blank" class="mt-auto text-xs md:text-sm font-medium text-white hover:opacity-70 transition-opacity">
                         <span class="underline underline-offset-4 decoration-1">Watch</span> →
                     </a>
                 </div>
             </div>
 
-            <!-- Case 10: Ocean Park -->
+            <!-- Case 10: Ocean Park Halloween -->
             <div class="project-card reveal rounded-3xl overflow-hidden group">
                 <div class="aspect-[16/9] overflow-hidden bg-[#111]">
-                    <img src="https://i.imgur.com/QiTfKcm.jpg" alt="Ocean Park" class="w-full h-full object-cover">
+                    <img src="https://i.imgur.com/QiTfKcm.jpg" alt="Ocean Park Halloween" class="w-full h-full object-cover">
                 </div>
                 <div class="p-6 md:p-10 flex flex-col flex-1 text-left">
                     <div class="flex justify-between items-start mb-4">
@@ -282,17 +304,17 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">10</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">Exhilarating Spookiness</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Crafting a high-quality video that captures the exhilarating essence of Halloween.</p>
+                    <p class="text-sm md:text-base text-[#86868b] font-light leading-relaxed mb-6">Crafting a high-quality video that captures the exhilarating essence of Halloween.</p>
                     <a href="https://drive.google.com/file/d/17Ox2akvC1h9QOArMKsZiHtEEeu1WfH-T/view?usp=drive_link" target="_blank" class="mt-auto text-xs md:text-sm font-medium text-white hover:opacity-70 transition-opacity">
                         <span class="underline underline-offset-4 decoration-1">Watch</span> →
                     </a>
                 </div>
             </div>
 
-            <!-- Case 11: MTR x Yolica -->
+            <!-- Case 11: MTR 45th Anniversary -->
             <div class="project-card reveal rounded-3xl overflow-hidden group">
                 <div class="aspect-[16/9] overflow-hidden bg-[#111]">
-                    <img src="https://i.imgur.com/uhvWN9T.jpg" alt="MTR x Yolica" class="w-full h-full object-cover">
+                    <img src="https://i.imgur.com/uhvWN9T.jpg" alt="MTR Anniversary" class="w-full h-full object-cover">
                 </div>
                 <div class="p-6 md:p-10 flex flex-col flex-1 text-left">
                     <div class="flex justify-between items-start mb-4">
@@ -300,14 +322,14 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">11</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">Brighter Tomorrow</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Partnering with YOLICA to refresh MTR's image for its 45th anniversary.</p>
+                    <p class="text-sm md:text-base text-[#86868b] font-light leading-relaxed mb-6">Partnering with YOLICA to refresh MTR's image for its 45th anniversary.</p>
                     <a href="https://drive.google.com/file/d/16fc0iNDhanW--aBPbtTBpI0VuRtoYJMb/view?usp=drive_link" target="_blank" class="mt-auto text-xs md:text-sm font-medium text-white hover:opacity-70 transition-opacity">
                         <span class="underline underline-offset-4 decoration-1">Watch</span> →
                     </a>
                 </div>
             </div>
 
-            <!-- Case 12: InstaMockExam -->
+            <!-- Case 12: Hang Seng InstaMockExam -->
             <div class="project-card reveal rounded-3xl overflow-hidden group">
                 <div class="aspect-[16/9] overflow-hidden bg-[#111]">
                     <img src="https://i.imgur.com/Xcriccb.jpg" alt="InstaMockExam" class="w-full h-full object-cover">
@@ -318,7 +340,7 @@
                         <span class="text-[10px] md:text-xs border border-white/10 px-2 py-1 rounded">12</span>
                     </div>
                     <h3 class="text-2xl md:text-3xl font-semibold mb-3 text-white text-pretty">InstaMockExam</h3>
-                    <p class="text-sm md:text-base text-[#86868b] leading-relaxed mb-6">Developing an innovative social media activation that earned my first Kam Fan Gold Award.</p>
+                    <p class="text-sm md:text-base text-[#86868b] font-light leading-relaxed mb-6">Developing an innovative social media activation that earned my first Kam Fan Gold Award.</p>
                     <a href="https://drive.google.com/file/d/1-DHVXuTlGvvQz3biohF2MOX0QQkWR_wO/view?usp=drive_link" target="_blank" class="mt-auto text-xs md:text-sm font-medium text-white hover:opacity-70 transition-opacity">
                         <span class="underline underline-offset-4 decoration-1">Watch</span> →
                     </a>
@@ -328,16 +350,16 @@
         </div>
     </section>
 
-    <!-- 經歷介紹區塊 (B部分) -->
-    <section id="about" class="py-24 px-6 md:px-12 bg-[#0a0a0a] text-left">
+    <!-- 經歷介紹區塊 -->
+    <section id="about" class="py-24 px-6 md:px-12 bg-black/40 backdrop-blur-md text-left">
         <div class="max-w-4xl mx-auto text-left">
-            <h2 class="text-4xl md:text-5xl font-bold mb-12 reveal tracking-tight text-white leading-tight text-left">The Creative Mind.</h2>
+            <!-- 更新標題為：Strategic Narratives. -->
+            <h2 class="text-4xl md:text-5xl font-bold mb-12 reveal tracking-tight text-white leading-tight text-left">Strategic Narratives.</h2>
             <div class="reveal">
                 <p class="text-lg md:text-2xl leading-relaxed text-[#86868b] mb-12 font-light text-left text-pretty">
                     I believe that every impactful campaign starts with a compelling story. For more than a decade, I have been harmonizing business objectives with emotive storytelling for Hong Kong’s leading brands, proving that work shouldn't just look cool — it performs.
                 </p>
                 <div class="space-y-6">
-                    <!-- Narrow Door -->
                     <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
                         <div class="flex flex-col">
                             <span class="font-medium text-white text-lg text-pretty">Narrow Door</span>
@@ -345,7 +367,6 @@
                         </div>
                         <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2">Creative Director</span>
                     </div>
-                    <!-- Secret Tour -->
                     <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
                         <div class="flex flex-col">
                             <span class="font-medium text-white text-lg text-pretty">Secret Tour Hong Kong</span>
@@ -353,7 +374,6 @@
                         </div>
                         <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2 text-pretty">Freelance Creative</span>
                     </div>
-                    <!-- Publicis Hong Kong (Updated Name) -->
                     <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
                         <div class="flex flex-col">
                             <span class="font-medium text-white text-lg text-pretty">Publicis Hong Kong</span>
@@ -361,7 +381,6 @@
                         </div>
                         <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2 text-pretty">Freelance Creative</span>
                     </div>
-                    <!-- Bread Digital -->
                     <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
                         <div class="flex flex-col">
                             <span class="font-medium text-white text-lg text-pretty">The Bread Digital</span>
@@ -369,21 +388,19 @@
                         </div>
                         <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2">Associate Creative Director</span>
                     </div>
-                    <!-- Dentsu -->
                     <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
                         <div class="flex flex-col">
                             <span class="font-medium text-white text-lg text-pretty">Dentsu McGarryBowen</span>
                             <span class="text-[10px] text-[#86868b] uppercase tracking-wider">Sep 2017 – May 2019</span>
                         </div>
-                        <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2">Senior Copywriter</span>
+                        <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2 text-pretty">Senior Copywriter</span>
                     </div>
-                    <!-- DDB -->
                     <div class="flex flex-col sm:flex-row sm:justify-between border-b border-white/10 pb-4 gap-2">
                         <div class="flex flex-col">
                             <span class="font-medium text-white text-lg text-pretty">DDB Hong Kong</span>
                             <span class="text-[10px] text-[#86868b] uppercase tracking-wider">Feb 2017 – Sep 2017</span>
                         </div>
-                        <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2">Senior Copywriter</span>
+                        <span class="text-[#86868b] sm:text-right uppercase text-[11px] tracking-widest pt-2 text-pretty">Senior Copywriter</span>
                     </div>
                 </div>
             </div>
@@ -400,8 +417,7 @@
                     <span class="transform group-hover:translate-x-2 transition-transform duration-300">→</span>
                 </a>
             </div>
-            
-            <p class="mt-20 text-[10px] uppercase tracking-[0.4em] opacity-30">© <span id="copyright-year">2025</span> Sean Leung. All Rights Reserved.</p>
+            <p class="mt-20 text-[10px] uppercase tracking-[0.4em] opacity-30">© <span id="copyright-year"></span> Sean Leung. All Rights Reserved.</p>
         </div>
     </footer>
 
